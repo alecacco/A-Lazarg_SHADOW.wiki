@@ -31,14 +31,14 @@ Collecting feedback about application usage directly from end-users.
 
 ### Front-end developers (React Native)
 * Alessandro Cacco
-* Andrea Ferigo
+* Riccardo Franceschini
 * Andrea Pelizzari
 * Lorenzo Masciullo
 
 ### Back-end developers (Node, MongoDB)
 * Enrico Zardini
 * Luigi Filippo Pavan
-* Riccardo Franceschini
+* Andrea Ferigo
 
 ## Communication method
 We as a group will mainly organize all the project-related topics throw our slack group.
